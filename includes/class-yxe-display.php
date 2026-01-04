@@ -52,7 +52,7 @@ class YXE_Display
         ob_start();
         ?>
         <div class="yxe-leads-dashboard">
-            <!-- YXE Leads v1.1.7 - Inline CSS Fix Applied -->
+            <!-- Leads Analytics v1.1.9 - Inline CSS Fix Applied -->
             <!-- Filter Bar -->
             <!-- Enterprise Header -->
             <div class="yxe-header-container">

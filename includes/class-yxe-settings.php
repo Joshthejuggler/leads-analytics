@@ -13,8 +13,8 @@ class YXE_Settings
     public function add_admin_menu()
     {
         add_menu_page(
-            'YXE Leads Settings',
-            'YXE Leads',
+            'Leads Analytics Settings',
+            'Analytics',
             'manage_options',
             'yxe_leads',
             array($this, 'settings_page_html')

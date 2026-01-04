@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: YXE Leads
+ * Plugin Name: Leads Analytics
  * Description: Connects to Google Sheets to visualize lead statistics.
- * Version: 1.1.7
- * Author: Antigravity
+ * Version: 1.1.9
+ * Author: Digital Workhorse
  */
 
 if (!defined('ABSPATH')) {
